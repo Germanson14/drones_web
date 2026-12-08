@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Altura Drones · Servicio técnico y venta de drones en Valencia</title>
+  <meta name="description" content="Taller oficial de reparación, mantenimiento y venta de drones en Valencia. Diagnóstico en 24 h, garantía de 12 meses y envío a toda España.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="top">
+    <a href="#top" class="logo" aria-label="Altura Drones, inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="3.5"/><path d="M16 12.5 9 5.5M16 12.5l7-7M16 19.5l-7 7M16 19.5l7 7" /><circle cx="7" cy="5" r="4"/><circle cx="25" cy="5" r="4"/><circle cx="7" cy="27" r="4"/><circle cx="25" cy="27" r="4"/></svg>
+      <span>Altura<em>Drones</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#tienda">Tienda</a>
+      <a href="#taller">Taller</a>
+    </nav>
+    <a href="#contacto" class="btn btn-small">Pedir cita</a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow mono reveal">Taller técnico · Valencia · Desde 2017</p>
+        <h1 class="reveal d1">Tu dron vuelve<br>a volar. <em>Mejor<br>que antes.</em></h1>
+        <p class="lead reveal d2">Reparamos, calibramos y vendemos drones de consumo y profesionales. Diagnóstico gratuito en 24&nbsp;h y 12&nbsp;meses de garantía en cada reparación.</p>
+        <div class="hero-actions reveal d3">
+          <a href="#contacto" class="btn">Solicitar reparación</a>
+          <a href="#tienda" class="btn btn-ghost">Ver tienda <span aria-hidden="true">→</span></a>
+        </div>
+        <dl class="hero-stats reveal d4">
+          <div><dt>Drones reparados</dt><dd><span data-count="8420">0</span></dd></div>
+          <div><dt>Plazo medio</dt><dd><span data-count="72">0</span>&nbsp;h</dd></div>
+          <div><dt>Valoración</dt><dd>4,9<small>/5</small></dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero-drone" aria-label="Ilustración técnica de un dron cuadricóptero">
+        <svg viewBox="0 0 520 520" class="blueprint">
+          <defs>
+            <radialGradient id="propBlur" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="currentColor" stop-opacity=".0"/>
+              <stop offset="70%" stop-color="currentColor" stop-opacity=".08"/>
+              <stop offset="100%" stop-color="currentColor" stop-opacity=".18"/>
+            </radialGradient>
+          </defs>
+          <!-- guide circles -->
+          <circle cx="260" cy="260" r="235" class="guide"/>
+          <circle cx="260" cy="260" r="170" class="guide dashed"/>
+          <line x1="260" y1="10" x2="260" y2="510" class="guide"/>
+          <line x1="10" y1="260" x2="510" y2="260" class="guide"/>
+          <!-- arms -->
+          <g class="arms">
+            <path d="M228 228 L128 128 M292 228 L392 128 M228 292 L128 392 M292 292 L392 392"/>
+          </g>
+          <!-- motors + props -->
+          <g class="rotor" style="--x:128px;--y:128px">
+            <circle cx="128" cy="128" r="78" fill="url(#propBlur)" class="disc"/>
+            <g class="prop"><path d="M128 128 m-74 -6 q74 -10 148 6 q-74 10 -148 -6z"/></g>
+            <circle cx="128" cy="128" r="14" class="motor"/>
+          </g>
+          <g class="rotor rev" style="--x:392px;--y:128px">
+            <circle cx="392" cy="128" r="78" fill="url(#propBlur)" class="disc"/>
+            <g class="prop"><path d="M392 128 m-74 -6 q74 -10 148 6 q-74 10 -148 -6z"/></g>
+            <circle cx="392" cy="128" r="14" class="motor"/>
+          </g>
+          <g class="rotor rev" style="--x:128px;--y:392px">
+            <circle cx="128" cy="392" r="78" fill="url(#propBlur)" class="disc"/>
+            <g class="prop"><path d="M128 392 m-74 -6 q74 -10 148 6 q-74 10 -148 -6z"/></g>
+            <circle cx="128" cy="392" r="14" class="motor"/>
+          </g>
+          <g class="rotor" style="--x:392px;--y:392px">
+            <circle cx="392" cy="392" r="78" fill="url(#propBlur)" class="disc"/>
+            <g class="prop"><path d="M392 392 m-74 -6 q74 -10 148 6 q-74 10 -148 -6z"/></g>
+            <circle cx="392" cy="392" r="14" class="motor"/>
+          </g>
+          <!-- body -->
+          <rect x="210" y="200" width="100" height="120" rx="34" class="body"/>
+          <rect x="232" y="186" width="56" height="22" rx="8" class="cam"/>
+          <circle cx="260" cy="197" r="6" class="lens"/>
+          <circle cx="260" cy="268" r="6" class="led"/>
+          <!-- dimension marks -->
+          <g class="dim">
+            <path d="M128 488 H392 M128 480 v16 M392 480 v16"/>
+            <text x="260" y="476" text-anchor="middle">264 mm</text>
+          </g>
+        </svg>
+        <figcaption class="callout c1 mono"><span class="dot"></span>Calibración IMU ± 0,01°</figcaption>
+        <figcaption class="callout c2 mono"><span class="dot"></span>Motores 2207 · 1950 KV</figcaption>
+        <figcaption class="callout c3 mono"><span class="dot"></span>Gimbal 3 ejes revisado</figcaption>
+      </figure>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track mono">
+        <span>Reparación de gimbal</span><i>✦</i><span>Cambio de motores</span><i>✦</i><span>Recuperación de vuelo perdido</span><i>✦</i><span>Baterías inteligentes</span><i>✦</i><span>Calibración de brújula e IMU</span><i>✦</i><span>Drones FPV a medida</span><i>✦</i><span>Formación A1/A3 y A2</span><i>✦</i>
+        <span>Reparación de gimbal</span><i>✦</i><span>Cambio de motores</span><i>✦</i><span>Recuperación de vuelo perdido</span><i>✦</i><span>Baterías inteligentes</span><i>✦</i><span>Calibración de brújula e IMU</span><i>✦</i><span>Drones FPV a medida</span><i>✦</i><span>Formación A1/A3 y A2</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios">
+      <header class="section-head">
+        <p class="eyebrow mono">01 — Servicio técnico</p>
+        <h2>Todo lo que tu dron<br>necesita, <em>en un taller.</em></h2>
+        <p class="section-intro">Cinco técnicos certificados, banco de pruebas propio y stock de más de 1.200 recambios. Trabajamos con drones de consumo, FPV y equipos profesionales de inspección y agricultura.</p>
+      </header>
+
+      <ol class="services">
+        <li class="service">
+          <span class="num mono">01</span>
+          <div>
+            <h3>Reparación tras accidente</h3>
+            <p>Brazos, carcasas, hélices, motores y placas. Presupuesto cerrado antes de tocar nada.</p>
+          </div>
+          <span class="price mono">desde 49&nbsp;€</span>
+        </li>
+        <li class="service">
+          <span class="num mono">02</span>
+          <div>
+            <h3>Gimbal y cámara</h3>
+            <p>Sustitución de cable flex, motores de gimbal y sensores. Ajuste fino para vídeo sin vibraciones.</p>
+          </div>
+          <span class="price mono">desde 89&nbsp;€</span>
+        </li>
+        <li class="service">
+          <span class="num mono">03</span>
+          <div>
+            <h3>Mantenimiento preventivo</h3>
+            <p>Revisión de 32 puntos, limpieza, firmware y prueba de vuelo con informe técnico en PDF.</p>
+          </div>
+          <span class="price mono">59&nbsp;€</span>
+        </li>
+        <li class="service">
+          <span class="num mono">04</span>
+          <div>
+            <h3>Baterías y carga</h3>
+            <p>Diagnóstico de celdas, reequilibrado y reciclaje certificado de baterías LiPo dañadas.</p>
+          </div>
+          <span class="price mono">desde 25&nbsp;€</span>
+        </li>
+        <li class="service">
+          <span class="num mono">05</span>
+          <div>
+            <h3>Flotas profesionales</h3>
+            <p>Contratos de mantenimiento para empresas de topografía, agricultura e inspección. Dron de sustitución incluido.</p>
+          </div>
+          <span class="price mono">a medida</span>
+        </li>
+        <li class="service">
+          <span class="num mono">06</span>
+          <div>
+            <h3>Formación de pilotos</h3>
+            <p>Cursos prácticos para las categorías A1/A3 y A2, y vuelo avanzado en nuestra zona de pruebas de Paterna.</p>
+          </div>
+          <span class="price mono">desde 120&nbsp;€</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="section process-section" id="proceso">
+      <header class="section-head light">
+        <p class="eyebrow mono">02 — Cómo trabajamos</p>
+        <h2>De la caja al cielo<br><em>en cuatro pasos.</em></h2>
+      </header>
+      <div class="process">
+        <article class="step">
+          <span class="step-time mono">Día 0</span>
+          <h3>Recogida</h3>
+          <p>Lo traes al taller o pedimos un mensajero a tu casa. Envío asegurado gratis en reparaciones de más de 150&nbsp;€.</p>
+        </article>
+        <article class="step">
+          <span class="step-time mono">24 h</span>
+          <h3>Diagnóstico</h3>
+          <p>Revisión en banco de pruebas y lectura de registros de vuelo. Te enviamos fotos y un presupuesto cerrado.</p>
+        </article>
+        <article class="step">
+          <span class="step-time mono">48–72 h</span>
+          <h3>Reparación</h3>
+          <p>Recambios originales o equivalentes certificados. Puedes seguir el estado desde tu móvil.</p>
+        </article>
+        <article class="step">
+          <span class="step-time mono">Entrega</span>
+          <h3>Prueba de vuelo</h3>
+          <p>Vuelo de verificación de 15 minutos, informe técnico y 12 meses de garantía en piezas y mano de obra.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TIENDA -->
+    <section class="section" id="tienda">
+      <header class="section-head row">
+        <div>
+          <p class="eyebrow mono">03 — Tienda</p>
+          <h2>Drones probados<br><em>por técnicos.</em></h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Filtrar productos">
+          <button class="filter active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+          <button class="filter" data-filter="foto" role="tab" aria-selected="false">Foto y vídeo</button>
+          <button class="filter" data-filter="fpv" role="tab" aria-selected="false">FPV</button>
+          <button class="filter" data-filter="pro" role="tab" aria-selected="false">Profesional</button>
+        </div>
+      </header>
+
+      <div class="products">
+        <article class="product" data-cat="foto">
+          <div class="product-visual v1">
+            <span class="tag mono">Más vendido</span>
+            <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#mini-drone"/></svg>
+          </div>
+          <div class="product-info">
+            <p class="mono cat">Foto y vídeo</p>
+            <h3>Vector Mini 4K</h3>
+            <ul class="specs mono"><li>249 g</li><li>34 min</li><li>4K/60</li></ul>
+            <div class="product-foot"><span class="cost">649&nbsp;€</span><button class="add" aria-label="Añadir Vector Mini 4K al carrito">+</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="foto">
+          <div class="product-visual v2">
+            <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#mini-drone"/></svg>
+          </div>
+          <div class="product-info">
+            <p class="mono cat">Foto y vídeo</p>
+            <h3>Vector Air 2</h3>
+            <ul class="specs mono"><li>720 g</li><li>42 min</li><li>5,4K</li></ul>
+            <div class="product-foot"><span class="cost">1.149&nbsp;€</span><button class="add" aria-label="Añadir Vector Air 2 al carrito">+</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="fpv">
+          <div class="product-visual v3">
+            <span class="tag mono">Montado en taller</span>
+            <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#mini-drone"/></svg>
+          </div>
+          <div class="product-info">
+            <p class="mono cat">FPV</p>
+            <h3>Cierzo 5" Freestyle</h3>
+            <ul class="specs mono"><li>6S</li><li>O3 digital</li><li>150 km/h</li></ul>
+            <div class="product-foot"><span class="cost">489&nbsp;€</span><button class="add" aria-label="Añadir Cierzo 5 Freestyle al carrito">+</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="fpv">
+          <div class="product-visual v4">
+            <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#mini-drone"/></svg>
+          </div>
+          <div class="product-info">
+            <p class="mono cat">FPV</p>
+            <h3>Levante Cine 3.5"</h3>
+            <ul class="specs mono"><li>4S</li><li>Protectores</li><li>Interior</li></ul>
+            <div class="product-foot"><span class="cost">399&nbsp;€</span><button class="add" aria-label="Añadir Levante Cine 3.5 al carrito">+</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="pro">
+          <div class="product-visual v5">
+            <span class="tag mono">Clase C2</span>
+            <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#mini-drone"/></svg>
+          </div>
+          <div class="product-info">
+            <p class="mono cat">Profesional</p>
+            <h3>Atalaya T2 Térmico</h3>
+            <ul class="specs mono"><li>640×512</li><li>45 min</li><li>IP55</li></ul>
+            <div class="product-foot"><span class="cost">4.290&nbsp;€</span><button class="add" aria-label="Añadir Atalaya T2 Térmico al carrito">+</button></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="pro">
+          <div class="product-visual v6">
+            <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#mini-drone"/></svg>
+          </div>
+          <div class="product-info">
+            <p class="mono cat">Profesional</p>
+            <h3>Huerta AG10 Pulverizador</h3>
+            <ul class="specs mono"><li>10 L</li><li>RTK</li><li>6 ha/h</li></ul>
+            <div class="product-foot"><span class="cost">9.800&nbsp;€</span><button class="add" aria-label="Añadir Huerta AG10 Pulverizador al carrito">+</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="shop-note mono">Todos los drones se entregan revisados, con firmware actualizado y 2 años de garantía. Financiación hasta 12 meses sin intereses.</p>
+    </section>
+
+    <!-- TALLER / CIFRAS -->
+    <section class="section workshop" id="taller">
+      <div class="workshop-copy">
+        <p class="eyebrow mono">04 — El taller</p>
+        <h2>Nueve años<br><em>entre hélices.</em></h2>
+        <p>Altura Drones nació en 2017 en un pequeño local de Russafa, cuando Lucía Ferrer y Andrés Climent, ingenieros aeronáuticos por la UPV, empezaron a reparar los drones de amigos fotógrafos. Hoy tenemos 420&nbsp;m² de taller en Valencia, un campo de vuelo en Paterna y clientes en toda España.</p>
+        <p>Somos operador registrado ante la autoridad aeronáutica y trabajamos con protocolos de descarga electrostática, banco de motores y cámara de calibración propia.</p>
+      </div>
+      <dl class="figures">
+        <div><dd>5</dd><dt>Técnicos certificados</dt></div>
+        <div><dd>1.200+</dd><dt>Referencias de recambio en stock</dt></div>
+        <div><dd>97,3&nbsp;%</dd><dt>Reparaciones sin incidencias en garantía</dt></div>
+        <div><dd>38</dd><dt>Empresas con contrato de flota</dt></div>
+      </dl>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section quotes">
+      <p class="eyebrow mono">05 — Clientes</p>
+      <div class="quote-wrap">
+        <blockquote class="quote active">
+          <p>“Se me cayó al mar en Xàbia. Pensaba que estaba perdido. En cuatro días volvía a grabar, y con el informe técnico entendí qué había fallado.”</p>
+          <footer class="mono">Marta S. · Fotógrafa de bodas</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“Llevamos seis drones de inspección con su contrato de flota. Cuando uno entra en taller, al día siguiente tenemos uno de sustitución.”</p>
+          <footer class="mono">Jordi P. · Jefe de operaciones, ingeniería de inspección</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“Me montaron el FPV a medida y me enseñaron a volarlo. El trato es de taller de barrio, el nivel técnico de laboratorio.”</p>
+          <footer class="mono">Álex R. · Piloto FPV aficionado</footer>
+        </blockquote>
+      </div>
+      <div class="quote-dots" role="tablist" aria-label="Testimonios">
+        <button class="active" aria-label="Testimonio 1"></button>
+        <button aria-label="Testimonio 2"></button>
+        <button aria-label="Testimonio 3"></button>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact" id="contacto">
+      <div class="contact-info">
+        <p class="eyebrow mono">06 — Contacto</p>
+        <h2>Cuéntanos qué<br><em>le ha pasado.</em></h2>
+        <ul class="contact-list">
+          <li><span class="mono">Taller</span>Carrer de l'Enginyer Fausto Elio 14, 46011 Valencia</li>
+          <li><span class="mono">Teléfono</span>+34 960 000 214</li>
+          <li><span class="mono">Email</span>taller@alturadrones.es</li>
+          <li><span class="mono">Horario</span>L–V 9:00–19:00 · S 10:00–14:00</li>
+        </ul>
+      </div>
+
+      <form class="form" novalidate>
+        <div class="field">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="model">Modelo de dron</label>
+          <input id="model" name="model" type="text" placeholder="Ej. Vector Mini 4K">
+        </div>
+        <div class="field">
+          <label for="type">Tipo de servicio</label>
+          <select id="type" name="type">
+            <option>Reparación tras accidente</option>
+            <option>Gimbal y cámara</option>
+            <option>Mantenimiento preventivo</option>
+            <option>Baterías</option>
+            <option>Flota profesional</option>
+            <option>Compra / asesoramiento</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="msg">¿Qué ha ocurrido?</label>
+          <textarea id="msg" name="msg" rows="4" placeholder="Describe el fallo o el accidente"></textarea>
+        </div>
+        <button type="submit" class="btn full">Enviar solicitud</button>
+        <p class="form-status mono" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-big" aria-hidden="true">Altura<em>Drones</em></div>
+    <div class="footer-row mono">
+      <span>© 2026 Altura Drones S.L. · Valencia</span>
+      <span>Recambios · Garantía · Privacidad</span>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- Reusable product drone -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mini-drone" viewBox="0 0 200 140">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M84 62 50 40M116 62l34-22M84 82 50 104M116 82l34 22"/>
+        <ellipse cx="46" cy="38" rx="30" ry="5" class="p"/>
+        <ellipse cx="154" cy="38" rx="30" ry="5" class="p"/>
+        <ellipse cx="46" cy="106" rx="30" ry="5" class="p"/>
+        <ellipse cx="154" cy="106" rx="30" ry="5" class="p"/>
+        <rect x="78" y="56" width="44" height="32" rx="12" fill="currentColor" fill-opacity=".12"/>
+        <circle cx="100" cy="92" r="6"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="toast mono" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
